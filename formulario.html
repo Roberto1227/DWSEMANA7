@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Registro</h1>
+    <h4>Roberto Cralos Chaváez Campos SMTR044024</h2>
+    <form action="#">
+        <fieldset>
+            <!--PRIMER APARTADO DE REGISTRO DE DATOS-->
+            <legend> Informacion General</legend>
+
+            <label for="nombres">Nombres:</label>
+            <input type="text" name="nombres" id="nombres" placeholder="Ingrese sus nombres" required>
+            <br>
+
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" name="apellidos" id="apellidos" placeholder="Ingrese sus apellidos" required>
+            <br>
+        
+        </fieldset>  
+        <br>
+
+        <fieldset>
+            <legend>Datos de Contacto</legend>
+
+            <label for="correo">Correo Electronico:</label>
+            <input type="email" name="correo" id="email" placeholder="Ingresa su correo ">
+            <br>
+            <label for="tel">Telefono:</label>
+            <input type="tel" name="tel" id="telefono" pattern="[0-9]{0, 15}" placeholder="EJ: 1234567890 ,  Sin sinbolos" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferencias</legend>
+
+            <label for="colorFav">Elige tu color faborito:</label>
+            <br>
+            <input type="radio" name="colorFav" id="azul" value="azul" checked>
+            <label for="azul">Azul</label>
+        
+            <input type="radio" name="colorFav" id="rojo" value="rojo" checked>
+            <label for="rojo">Rojo</label>
+            
+            <input type="radio" name="colorFav" id="verde" value="verde" checked>
+            <label for="verde">Verde</label>
+
+            <br>
+
+            <label for="musica">Hobbies:</label>
+            <br>
+
+            <input type="checkbox" name="" id="" value="caminar">Caminar
+            <input type="checkbox" name="" id="" value="correr">Correr
+            <input type="checkbox" name="" id="" value="dibujar">Dibujar
+            <input type="checkbox" name="" id="" value="leer">Leer
+            <input type="checkbox" name="" id="" value="nadar">Nadar
+            <input type="checkbox" name="" id="" value="cocinar">Cocinar
+    
+        </fieldset>
+    <br>
+    <label for="genero">Genero:</label>
+    <select name="" id="">
+        <option value="">Masculino</option>
+        <option value="">Femenino</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpiar</button>
+     </form>
+    
+</body>
+</html>
